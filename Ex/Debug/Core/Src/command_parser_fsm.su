@@ -1,0 +1,5 @@
+command_parser_fsm.c:23:6:initializeData	16	static
+command_parser_fsm.c:30:6:insertBuffer	8	static
+command_parser_fsm.c:42:6:command_RST	16	static
+command_parser_fsm.c:51:6:command_OK	16	static
+command_parser_fsm.c:60:6:command_parser	8	static
